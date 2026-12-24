@@ -28,11 +28,11 @@
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1798078158,
+          "publishTimestamp": 1798080120,
           "source": {
             "type": "git",
             "url": "https://github.com/Dingchao-0616/local-zhihui-diagnosis-workbench.git",
-            "commit": "0000000000000000000000000000000000000000"
+            "commit": "fee538cf151a9d8336b69c3a62c4157e2fd5a1dd"
           }
         }
       ]
