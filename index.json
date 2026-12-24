@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "title": {
+    "en": "DSH Plugin Market",
+    "zh": "DSH 插件市场"
+  },
+  "description": {
+    "en": "Internal DSH plugin index",
+    "zh": "内部 DSH 插件分发索引"
+  },
+  "plugins": [
+    {
+      "name": "@local/zhihui-diagnosis-workbench",
+      "title": {
+        "en": "Zhihui Diagnosis Workbench",
+        "zh": "智能诊断工作台"
+      },
+      "description": {
+        "en": "Cinnabar-gold theme, launch animation and product branding replacement",
+        "zh": "智能诊断工作台 · 朱砂金韵：中国红主题、启动动画与产品品牌替换"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8cmVjdCB4PSI0LjUiIHk9IjQuNSIgd2lkdGg9IjI3IiBoZWlnaHQ9IjI3IiByeD0iNyIgZmlsbD0iIzlFMjAyNCIvPgogIDxyZWN0IHg9IjcuNzUiIHk9IjcuNzUiIHdpZHRoPSIyMC41IiBoZWlnaHQ9IjIwLjUiIHJ4PSIzLjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0U5QkU3OCIgc3Ryb2tlLXdpZHRoPSIxLjMiLz4KICA8cGF0aCBkPSJNOS41IDE5LjVoNC4xbDIuMS01IDMuMSA5LjcgMi4xLTQuN2g1LjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGRjFENSIgc3Ryb2tlLXdpZHRoPSIxLjc1IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8Y2lyY2xlIGN4PSIyNy4xIiBjeT0iMTIuNSIgcj0iMS4zNSIgZmlsbD0iI0U5QkU3OCIvPgo8L3N2Zz4K",
+      "author": "中电鸿信",
+      "homepage": "https://github.com/Dingchao-0616/local-zhihui-diagnosis-workbench",
+      "repository": {
+        "url": "https://github.com/Dingchao-0616/local-zhihui-diagnosis-workbench"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1798078158,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Dingchao-0616/local-zhihui-diagnosis-workbench.git",
+            "commit": "0000000000000000000000000000000000000000"
+          }
+        }
+      ]
+    }
+  ]
+}

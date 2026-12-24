@@ -1,0 +1,3 @@
+- insert:
+    - id: zhihui-diagnosis-workbench
+      name: '@local/zhihui-diagnosis-workbench'
